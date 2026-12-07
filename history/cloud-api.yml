@@ -1,7 +1,7 @@
 url: https://vidicenter.quividi.com/api/v1/whoami/
-status: down
-code: 503
-responseTime: 404
-lastUpdated: 2026-12-07T11:34:06.133Z
+status: up
+code: 401
+responseTime: 675
+lastUpdated: 2026-12-07T11:51:04.796Z
 startTime: 2026-10-30T11:10:43.874Z
 generator: Upptime <https://github.com/upptime/upptime>
