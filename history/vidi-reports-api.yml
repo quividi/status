@@ -1,7 +1,7 @@
 url: https://api.quividi.com/healthz/
-status: down
-code: 502
-responseTime: 404
-lastUpdated: 2026-12-23T09:26:46.530Z
+status: up
+code: 200
+responseTime: 687
+lastUpdated: 2026-12-23T09:44:52.540Z
 startTime: 2026-10-30T11:10:43.133Z
 generator: Upptime <https://github.com/upptime/upptime>
