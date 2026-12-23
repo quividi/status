@@ -1,7 +1,7 @@
 url: https://mcp.quividi.com/healthz/
-status: up
-code: 200
-responseTime: 594
-lastUpdated: 2026-12-22T23:08:30.557Z
+status: down
+code: 503
+responseTime: 19768
+lastUpdated: 2026-12-23T09:28:48.807Z
 startTime: 2026-10-30T10:46:24.020Z
 generator: Upptime <https://github.com/upptime/upptime>
