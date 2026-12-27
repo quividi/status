@@ -1,7 +1,7 @@
 url: https://quiotto.quividi.com/healthz/
-status: up
-code: 200
-responseTime: 424
-lastUpdated: 2026-12-26T23:07:56.053Z
+status: down
+code: 503
+responseTime: 619
+lastUpdated: 2026-12-27T17:37:40.168Z
 startTime: 2026-10-30T10:46:21.677Z
 generator: Upptime <https://github.com/upptime/upptime>
